@@ -153,3 +153,11 @@ exercises the proxy end-to-end against a live (or mocked) upstream.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+## Links
+
+- 🌐 Website: [huggehub.com](https://www.huggehub.com)
+- 💻 GitHub: [@astrodevit-creator](https://github.com/astrodevit-creator)
+- 🔗 LinkedIn: _(add your profile URL)_
