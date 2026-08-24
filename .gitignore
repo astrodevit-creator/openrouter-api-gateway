@@ -1,0 +1,38 @@
+# Dependencies
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Secrets / local config (NEVER commit these)
+.env
+.secret_key
+.env.local
+
+# Database (auto-created; not committed)
+*.db
+*.sqlite
+*.sqlite3
+gateway.db
+/data/
+
+# Python caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Test artifacts
+.coverage
+htmlcov/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Old single-file prototype (superseded by app/)
+server.py
+usage.json
+_probe.py

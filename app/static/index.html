@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>OpenRouter Free Gateway</title>
+<link rel="stylesheet" href="/dashboard/styles.css" />
+</head>
+<body>
+<div id="app">
+  <!-- Onboarding / login screen -->
+  <div id="auth-screen" class="auth-screen hidden">
+    <div class="auth-card">
+      <div class="brand">
+        <div class="brand-logo">OR</div>
+        <h1>OpenRouter Free Gateway</h1>
+        <p class="muted" id="auth-subtitle">Sign in to your gateway</p>
+      </div>
+      <div id="onboard-fields">
+        <label>Admin email</label>
+        <input id="auth-email" type="email" placeholder="admin@local.dev" value="admin@local.dev" />
+        <label>Admin password</label>
+        <input id="auth-password" type="password" placeholder="Choose a strong password" />
+        <label id="key-label" class="hidden">OpenRouter API key</label>
+        <input id="auth-key" type="password" class="hidden" placeholder="sk-or-v1-..." />
+        <p class="hint" id="key-hint">Get a free key at openrouter.ai/keys. It is encrypted and stored server-side — never exposed to the browser.</p>
+      </div>
+      <button id="auth-submit" class="btn-primary">Continue</button>
+      <div id="auth-error" class="error-box hidden"></div>
+      <div id="auth-success" class="success-box hidden"></div>
+    </div>
+  </div>
+
+  <!-- Main app -->
+  <div id="main-app" class="hidden">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo sm">OR</div>
+        <span>Gateway</span>
+      </div>
+      <nav>
+        <a class="nav-item active" data-view="overview">Overview</a>
+        <a class="nav-item" data-view="models">Models</a>
+        <a class="nav-item" data-view="chat">Smart Chat</a>
+        <a class="nav-item" data-view="usage">Usage</a>
+        <a class="nav-item" data-view="logs">Requests</a>
+        <a class="nav-item" data-view="keys">API Keys</a>
+        <a class="nav-item" data-view="settings">Settings</a>
+      </nav>
+      <div class="sidebar-foot">
+        <div id="conn-badge" class="badge">—</div>
+        <button id="logout-btn" class="btn-ghost">Logout</button>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <h2 id="view-title">Overview</h2>
+        <div class="topbar-right">
+          <span id="admin-email" class="muted"></span>
+        </div>
+      </header>
+      <div id="conn-banner" class="conn-banner hidden"></div>
+      <section id="view-container"></section>
+    </main>
+  </div>
+</div>
+<div id="toast" class="toast hidden"></div>
+<script src="/dashboard/app.js"></script>
+</body>
+</html>

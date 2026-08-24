@@ -1,0 +1,21 @@
+# Docker build context exclusions
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.git/
+.gitignore
+.env
+.env.example
+.secret_key
+*.db
+*.sqlite
+/data/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+tests/
+README.md
+Dockerfile
+docker-compose.yml
+.dockerignore
